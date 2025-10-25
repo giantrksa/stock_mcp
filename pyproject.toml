@@ -1,0 +1,45 @@
+[project]
+name = "idx-stock-agent"
+version = "0.1.0"
+description = "Autonomous AI agent for Indonesian stock analysis with MCP"
+authors = [
+    {name = "Stock AI Agent"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.18.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "mcp>=0.9.0",
+    "yfinance>=0.2.36",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "pandas-ta>=0.3.14b",
+    "schedule>=1.2.0",
+    "pytz>=2024.1",
+    "loguru>=0.7.0",
+    "rich>=13.7.0",
+    "pyyaml>=6.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
