@@ -49,3 +49,6 @@ Thumbs.db
 
 # Temporary files
 MCP_SETUP_COMPLETE.md
+
+# Cache
+cache/
